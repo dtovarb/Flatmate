@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #fff4d6;
+  --ink: #111111;
+  --coral: #ff5c62;
+  --turq: #1ccfc0;
+  --mint: #9af0c1;
+  --yellow: #ffd43d;
+  --pink: #ff8fce;
+  --violet: #9b7cff;
+}
+
+* { box-sizing: border-box; }
+html { min-height: 100%; }
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--ink);
+  background-color: var(--cream);
+  background-image: radial-gradient(#d8c9a7 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+  font-family: ui-rounded, "Arial Rounded MT Bold", "Trebuchet MS", system-ui, sans-serif;
+}
+button, input, select, textarea { font: inherit; }
+button, a, input, select, textarea { outline-color: var(--violet); outline-offset: 3px; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid var(--violet); }
+
+.shell { width: min(1180px, calc(100% - 32px)); margin: 0 auto; }
+.card { background: #fffdf4; border: 3px solid var(--ink); box-shadow: 7px 7px 0 var(--ink); border-radius: 18px; }
+.card-tight { background: #fffdf4; border: 3px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); border-radius: 14px; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 16px; border: 3px solid var(--ink); border-radius: 12px; font-weight: 900; cursor: pointer; box-shadow: 4px 4px 0 var(--ink); transition: transform .12s ease, box-shadow .12s ease; text-decoration: none; color: var(--ink); }
+.btn:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink); }
+.btn:active { transform: translate(4px, 4px); box-shadow: 0 0 0 var(--ink); }
+.btn-coral { background: var(--coral); }
+.btn-turq { background: var(--turq); }
+.btn-yellow { background: var(--yellow); }
+.btn-mint { background: var(--mint); }
+.btn-pink { background: var(--pink); }
+.btn-violet { background: var(--violet); }
+.btn-white { background: #fffdf4; }
+
+.field { display: grid; gap: 7px; }
+.field label { font-size: .86rem; font-weight: 900; }
+.field input, .field select, .field textarea { width: 100%; border: 3px solid var(--ink); border-radius: 11px; padding: 11px 12px; background: white; color: var(--ink); }
+.field textarea { min-height: 92px; resize: vertical; }
+
+.badge { display: inline-flex; align-items: center; padding: 5px 9px; border: 2px solid var(--ink); border-radius: 999px; font-size: .75rem; font-weight: 900; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; }
+}
